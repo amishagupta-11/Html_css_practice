@@ -1,0 +1,246 @@
+/* =========================
+   GLOBAL
+========================= */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+html, body {
+  height: 100%;
+}
+
+/* Make body flex container */
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main should take remaining space */
+.main {
+  flex: 1;
+}
+
+/* Footer styling */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: black;
+  color: white;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+  background-color: black;
+  color: white;
+  padding: 20px;
+}
+.header__title {
+  text-align: center;
+  margin-top: 0;
+}
+.header .nav {
+  margin-top: 10px;
+}
+.header .nav__link {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.header .nav__link:hover {
+  color: greenyellow;
+}
+.card__img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.card__desc {
+  max-width: 220px;
+  text-align: center;
+}
+/* =========================
+   HERO
+========================= */
+.hero {
+  background: #f4f4f4;
+  padding: 60px;
+  text-align: center;
+}
+.hero__title {
+  margin-bottom: 10px;
+}
+.hero__desc {
+  margin-bottom: 20px;
+}
+
+.hero-banner {
+  height: 100vh;
+  width: 100%;
+
+  background: 
+    linear-gradient(to right, rgba(0,0,0,0.3), rgba(0,0,0,0.6)),
+    url('/images/all_new_arrivals.jpg') no-repeat center center/cover;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+.hero-banner__content {
+  color: white;
+  max-width: 600px;
+}
+.hero-banner__title {
+  font-size: 50px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.hero-banner__subtitle {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.hero-banner__title {
+  font-size: 50px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.hero-banner__subtitle {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+/* BUTTON */
+.btn {
+  padding: 12px 25px;
+  border: none;
+  cursor: pointer;
+}
+.btn--primary {
+  background: black;
+  color: white;
+  transition: transform 0.3s ease;
+}
+.btn--primary:hover {
+  transform: scale(1.1);
+}
+
+/* =========================
+   COLLECTIONS
+========================= */
+.collections {
+  padding: 40px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+.collections__title {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* CARD */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 250px;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-10px);
+}
+.card__img {
+  width: 100%;
+}
+.nav {
+  display: flex;
+  align-items: center;
+  gap:50px;
+}
+.active {
+  border-bottom: 2px solid green;
+}
+
+/* Push Contact to right */
+.nav__link:last-child {
+  margin-left: auto;
+  margin-right:20px;
+}
+
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact__title {
+  margin-bottom: 30px;
+}
+
+.contact__form {
+  max-width: 500px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact__form input,
+.contact__form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Center button */
+.contact__form button {
+  align-self: center;
+}
+
+/* Contact info spacing */
+.contact__info {
+  margin-top: 30px;
+}
+/* =========================
+   ANIMATION
+========================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .collections {
+    flex-direction: column;
+    align-items: center;
+  }
+  .nav {
+    display: flex;
+    flex-direction: column;
+  }
+  .nav__link {
+    margin: 10px 0;
+  }
+}
+@media (max-width: 480px) {
+  .hero {
+    padding: 30px;
+  }
+  .btn {
+    width: 100%;
+  }
+}
